@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ganesh Lawn | Complete Event Venue</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&display=swap" rel="stylesheet">
+
+<style>
+body{
+margin:0;
+font-family:Poppins, sans-serif;
+background:#f8f9f9;
+color:#333;
+}
+
+/* HEADER */
+header{
+background:linear-gradient(45deg,#1e8449,#145a32);
+color:white;
+text-align:center;
+padding:25px;
+}
+
+/* NAVBAR */
+nav{
+background:#0e3d2b;
+text-align:center;
+padding:12px;
+}
+
+nav a{
+color:white;
+margin:15px;
+text-decoration:none;
+font-weight:bold;
+}
+
+nav a:hover{
+color:gold;
+}
+
+/* HERO */
+.hero{
+height:450px;
+background:url("https://images.unsplash.com/photo-1519167758481-83f550bb49b3") center/cover;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+color:white;
+text-shadow:2px 2px 10px black;
+}
+
+.hero h1{
+font-size:45px;
+}
+
+button{
+padding:12px 25px;
+border:none;
+background:gold;
+font-size:18px;
+border-radius:25px;
+cursor:pointer;
+}
+
+/* SECTION */
+.section{
+padding:50px;
+text-align:center;
+}
+
+.section h2{
+color:#1e8449;
+}
+
+/* CARDS */
+.container{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:20px;
+}
+
+.card{
+background:white;
+width:260px;
+padding:25px;
+border-radius:15px;
+box-shadow:0 5px 15px rgba(0,0,0,0.2);
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-8px);
+}
+
+/* LIST */
+ul{
+text-align:left;
+max-width:700px;
+margin:auto;
+}
+
+/* GALLERY */
+.gallery img{
+width:300px;
+height:200px;
+object-fit:cover;
+margin:10px;
+border-radius:12px;
+}
+
+/* CONTACT */
+.contact{
+background:#eafaf1;
+padding:40px;
+}
+
+footer{
+background:#145a32;
+color:white;
+text-align:center;
+padding:20px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>🌿 Ganesh Lawn</h1>
+<p>Your Complete Destination for Every Celebration</p>
+</header>
+
+<nav>
+<a href="#">Home</a>
+<a href="#about">About</a>
+<a href="#events">Events</a>
+<a href="#facilities">Facilities</a>
+<a href="#gallery">Gallery</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+<h1>Celebrate Every Moment With Us</h1>
+<button onclick="alert('Contact us for booking!')">Book Your Event</button>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="section">
+<h2>About Ganesh Lawn</h2>
+<p>
+Ganesh Lawn is a premium venue designed for hosting all types of family,
+social and corporate events. We provide beautiful decorations, spacious
+open lawns and complete event arrangements to make your function memorable.
+</p>
+</section>
+
+<!-- EVENTS -->
+<section id="events" class="section">
+<h2>Events We Organize</h2>
+
+<div class="container">
+
+<div class="card">
+<h3>💍 Weddings</h3>
+<p>Grand marriage ceremonies and receptions.</p>
+</div>
+
+<div class="card">
+<h3>🎂 Birthday Parties</h3>
+<p>Fun and joyful birthday celebrations.</p>
+</div>
+
+<div class="card">
+<h3>💑 Engagements</h3>
+<p>Ring ceremonies and pre-wedding events.</p>
+</div>
+
+<div class="card">
+<h3>🎉 Anniversaries</h3>
+<p>Celebrate your special milestones.</p>
+</div>
+
+<div class="card">
+<h3>🙏 Religious Functions</h3>
+<p>Pujas, cultural programs and ceremonies.</p>
+</div>
+
+<div class="card">
+<h3>🏢 Corporate Events</h3>
+<p>Meetings, parties and business gatherings.</p>
+</div>
+
+</div>
+</section>
+
+<!-- FACILITIES -->
+<section id="facilities" class="section">
+<h2>Our Facilities</h2>
+
+<ul>
+<li>✔ Spacious Open Lawn</li>
+<li>✔ Beautiful Stage Decoration</li>
+<li>✔ Lighting & Sound System</li>
+<li>✔ Catering Arrangement</li>
+<li>✔ Parking Facility</li>
+<li>✔ Generator Backup</li>
+<li>✔ Seating Arrangement</li>
+<li>✔ Bridal & Guest Rooms</li>
+<li>✔ Clean Washrooms</li>
+<li>✔ Event Management Support</li>
+</ul>
+
+</section>
+
+<!-- GALLERY -->
+<section id="gallery" class="section gallery">
+<h2>Our Gallery</h2>
+<img src="https://images.unsplash.com/photo-1529636798458-92182e662485">
+<img src="https://images.unsplash.com/photo-1469371670807-013ccf25f16a">
+<img src="https://images.unsplash.com/photo-1505236858219-8359eb29e329">
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="contact">
+<h2>Contact & Booking</h2>
+<p>📍 Location: Lucknow, Uttar Pradesh</p>
+<p>📞 Phone: +91 XXXXX XXXXX</p>
+<p>📧 Email: ganeshlawn@email.com</p>
+<p>🕒 Open For Booking: All Days</p>
+</section>
+
+<footer>
+<p>© 2026 Ganesh Lawn | All Celebrations Begin Here 🌿</p>
+</footer>
+
+</body>
+</html>
